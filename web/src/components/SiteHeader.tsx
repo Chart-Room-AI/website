@@ -28,25 +28,25 @@ export function SiteHeader() {
         </Link>
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-x-5 gap-y-2 text-sm font-medium text-white/80 md:flex md:justify-end"
+          className="hidden items-center gap-x-5 gap-y-2 text-sm font-medium text-white/80 lg:flex lg:justify-end"
         >
           {routes.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="inline-flex min-h-11 items-center rounded underline-offset-4 transition-colors hover:text-white hover:underline decoration-chart-gold/80"
+              className="inline-flex min-h-11 items-center whitespace-nowrap rounded underline-offset-4 transition-colors hover:text-white hover:underline decoration-chart-gold/80"
             >
               {item.label}
             </Link>
           ))}
           <a
             href={diagnosticRequestHref}
-            className="inline-flex min-h-10 items-center justify-center rounded-full bg-chart-gold px-4 text-sm font-semibold text-chart-navy shadow-sm transition hover:brightness-95"
+            className="inline-flex min-h-10 items-center justify-center whitespace-nowrap rounded-full bg-chart-gold px-4 text-sm font-semibold text-chart-navy shadow-sm transition hover:brightness-95"
           >
             Unlock AI for your Firm
           </a>
         </nav>
-        <details className="group relative shrink-0 md:hidden">
+        <details className="group relative shrink-0 lg:hidden">
           <summary className="inline-flex min-h-11 cursor-pointer list-none items-center rounded-md border border-white/30 px-4 text-sm font-semibold text-white transition hover:bg-white/10 [&::-webkit-details-marker]:hidden">
             Menu
           </summary>
