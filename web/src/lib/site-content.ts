@@ -8,6 +8,7 @@ export const auditHref = siteConfig.auditHref;
 export const routes = [
   { href: "/", label: "Home" },
   { href: "/why-chart-room", label: "Why us" },
+  { href: "/how-we-build", label: "How we build" },
   { href: "/expertise", label: "Expertise" },
   { href: "/experience", label: "Experience" },
   { href: "/about", label: "About" },
